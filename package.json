@@ -1,6 +1,6 @@
 {
   "name": "cryptostats",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "",
   "main": "_build/bundle.js",
   "devDependencies": {
